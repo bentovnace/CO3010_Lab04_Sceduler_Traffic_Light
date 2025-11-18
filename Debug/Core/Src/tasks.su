@@ -1,0 +1,11 @@
+../Core/Src/tasks.c:6:6:task_toggle_led_red	8	static
+../Core/Src/tasks.c:10:6:task_read_buttons	8	static
+../Core/Src/tasks.c:17:6:task_fsm_traffic_light	8	static
+../Core/Src/tasks.c:21:6:task_display_7seg	8	static
+../Core/Src/tasks.c:25:6:task_update_counter	8	static
+../Core/Src/tasks.c:31:6:task_blink_250ms	8	static
+../Core/Src/tasks.c:36:6:task_blink_amber_250ms	8	static
+../Core/Src/tasks.c:41:6:task_blink_green_250ms	8	static
+../Core/Src/tasks.c:46:6:task_blink_amber_500ms	8	static
+../Core/Src/tasks.c:51:6:task_status_update	4	static
+../Core/Src/tasks.c:61:6:task_traffic_light_transition	4	static

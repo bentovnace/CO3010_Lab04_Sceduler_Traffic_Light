@@ -1,0 +1,15 @@
+../Core/Src/scheduler.c:9:6:resetNodeData	16	static
+../Core/Src/scheduler.c:19:6:initFreeList	16	static
+../Core/Src/scheduler.c:28:6:List_init	8	static
+../Core/Src/scheduler.c:35:9:List_isEmpty	4	static
+../Core/Src/scheduler.c:40:9:List_getFreeIndex	16	static
+../Core/Src/scheduler.c:51:6:List_freeIndex	16	static
+../Core/Src/scheduler.c:58:6:List_insert	24	static
+../Core/Src/scheduler.c:115:6:List_removeHead	16	static
+../Core/Src/scheduler.c:127:6:SCH_Init	8	static
+../Core/Src/scheduler.c:133:6:SCH_Update	8	static
+../Core/Src/scheduler.c:151:6:SCH_Dispatch_Tasks	16	static
+../Core/Src/scheduler.c:190:10:SCH_Add_Task	32	static
+../Core/Src/scheduler.c:211:9:SCH_Delete_Task	32	static
+../Core/Src/scheduler.c:259:6:SCH_Report_Status	4	static
+../Core/Src/scheduler.c:264:6:SCH_Go_To_Sleep	8	static

@@ -1,0 +1,7 @@
+../Core/Src/led_7_seg.c:3:6:set_on_4digits	4	static
+../Core/Src/led_7_seg.c:12:6:unable_4digit	8	static
+../Core/Src/led_7_seg.c:19:6:display_4digits	8	static
+../Core/Src/led_7_seg.c:34:6:update_led_7seg_buffer	4	static
+../Core/Src/led_7_seg.c:42:6:display_a_digit	16	static
+../Core/Src/led_7_seg.c:50:6:display_number	16	static
+../Core/Src/led_7_seg.c:166:6:enable_digit	16	static

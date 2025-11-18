@@ -1,0 +1,4 @@
+../Core/Src/button.c:42:6:getKeyInput	7
+../Core/Src/button.c:78:5:isButtonPressed	2
+../Core/Src/button.c:89:5:isButtonLongPressed	2
+../Core/Src/button.c:99:6:resetButton	1
